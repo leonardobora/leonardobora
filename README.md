@@ -19,7 +19,7 @@ I'm passionate about building **AI systems** that deliver real impact — balanc
 
 **⌚ [b0r4-watch](https://github.com/leonardobora/b0r4-watch)** — open-source personal smartwatch on the LILYGO T-Watch S3 (SX1262 915 MHz): ESP32/LVGL firmware + Python agent server (FastAPI) with voice AI, music and home automation.
 
-**🔌 [mcp-wordpress](https://github.com/leonardobora/mcp-wordpress)** — MCP server for the WordPress REST API: manage pages, posts, shortcodes and Elementor content from your agent. Powers the [Curitiba Comedy Club](https://github.com/leonardobora/curitiba-comedy-club) site — where I also perform stand-up.
+**🔌 [mcp-wordpress](https://github.com/leonardobora/mcp-wordpress)** — MCP server for the WordPress REST API: manage pages, posts, shortcodes and Elementor content from your agent. Powers the Curitiba Comedy Club site — where I also perform stand-up.
 
 **🎯 [gupy-candidate-mcp](https://github.com/leonardobora/gupy-candidate-mcp)** — MCP server (PT-BR) that helps candidates apply to jobs on the Gupy platform.
 
