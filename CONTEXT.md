@@ -16,8 +16,6 @@ Glossário de termos canônicos usados nas decisões sobre o perfil público do 
 | **Alias** | "The Neuromancer" — apelido de programação do autor, usado no título do perfil e READMEs de projetos. |
 | **Momento Indústria** | Programa de rádio do IEL Paraná em parceria com Jovem Pan FM e CBN Curitiba, sobre empregabilidade jovem; o autor participou como convidado. |
 | **Google Student Ambassador** | Programa de embaixadores estudantis do Google 2026 — o autor foi selecionado. |
- 
- 
 
 ## Decisões registradas
 
